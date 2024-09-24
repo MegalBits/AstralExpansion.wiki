@@ -1,0 +1,1 @@
+Welcome to the Astral Expansion wiki! See sidebar for everything.
