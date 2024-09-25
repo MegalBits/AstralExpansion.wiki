@@ -2,7 +2,7 @@
 
 | Recipe | Input | Output |
 | ------ | ----- | ------ |
-| ![](https://github.com/MegalBits/AstralExpansion/blob/master/wiki-assets/recipes/crafting/astral-expansion/icon.png) | 2 [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot) <br> 4 [Bottle o' Enchanting](https://minecraft.wiki/w/Bottle_o%27_Enchanting) <br> 1 [Amethyst Shard](https://minecraft.wiki/w/Amethyst_Shard) | 1 Experience Siphon |
+| ![](https://github.com/MegalBits/AstralExpansion/blob/master/wiki-assets/recipes/crafting/experience_siphon.png) | 2 [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot) <br> 4 [Bottle o' Enchanting](https://minecraft.wiki/w/Bottle_o%27_Enchanting) <br> 1 [Amethyst Shard](https://minecraft.wiki/w/Amethyst_Shard) | 1 Experience Siphon |
 
 ## Usage
 
